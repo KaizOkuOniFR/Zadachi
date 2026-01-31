@@ -1,0 +1,13 @@
+.grid {
+      display: flex;
+      flex-wrap: wrap;
+      width: calc(100px * 3 + 10px * 2);
+      gap: 10px;
+    }
+    .item {
+      width: 100px;
+      height: 100px;
+      background: #e0e0e0;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    } 
